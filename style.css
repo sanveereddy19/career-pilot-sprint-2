@@ -1,0 +1,409 @@
+.header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 2px 50px;
+}
+
+.header h2{
+    font-size: 25px;
+    font-family: Arial, Helvetica, sans-serif;
+    color: blue;
+}
+
+.navbar{
+    display: flex;
+    gap: 20px;
+}
+
+.navbar a{
+    text-decoration: none;
+    font-size: 15px;
+    font-family: Arial, Helvetica, sans-serif;
+    color: black;
+    font-weight: bold;
+    transition: color 0.3s ease;
+
+}
+
+.navbar a:hover{
+    color: blue
+}
+
+.hero{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    padding: 80px;
+
+    background-color: #EEF2FF;
+}
+
+.hero h1{
+    font-size: 40px;
+    color: black;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.hero p{
+    font-size: 15px;
+    color: black;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.btn{
+    display : inline-block;
+    padding: 7px 10px ;
+    color: #EEF2FF;
+    text-decoration: none;
+    border-radius: 5px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 15px;
+    font-weight: bold;
+
+    background-color: blue;
+
+}
+
+.btn:hover{
+    background-color: rgb(216, 206, 206);
+}
+
+.hero-card{
+    width: 300px;
+    background-color:white;
+    padding:20px;
+    border-radius: 10px;
+    margin-left: auto;
+    box-shadow: 0px 0px 6px;
+}
+
+.hero-card h3{
+    color: blue;
+    font-size: 20px;
+    font-family: Arial, Helvetica, sans-serif;
+    margin: 0;
+}
+
+.hero-card ul{
+    list-style: none;
+    padding: 0;
+    margin: 20px;
+}
+
+.hero-card li{
+    background-color: #F3F4F6;
+    padding: 18px 10px;
+    margin-bottom: 20px;
+    border-radius: 10px;
+    font-size: 15px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.dashboard{
+    padding: 40px 80px;
+}
+
+.dashboard h2{
+    text-align: center;
+    font-size: 30px;
+    color: blue;
+    font-family: Arial, Helvetica, sans-serif;
+    margin-bottom: 30px;
+}
+
+
+.dash{
+    display: flex;
+    justify-content: space-around;
+    align-items: stretch;
+    gap: 50px;
+    flex-wrap: wrap;
+}
+
+.dashboard-card1{
+    background-color: white;
+    padding: 20px 25px;
+    border-radius: 10px;
+    box-shadow: 0px 0px 6px rgba(0,0,0,0.15);
+    flex: 1;
+    min-width: 250px;
+}
+
+.dashboard-card1 h3{
+    font-family: Arial, Helvetica, sans-serif;
+    color: blue;
+    margin-top: 0;
+}
+
+.dashboard-card1 p{
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.dashboard-card1 a{
+    text-decoration: none;
+    font-family: Arial, Helvetica, sans-serif;
+    color: blue;
+    font-weight: bold;
+}
+
+/* Task Manager & Coding Practice dashboard cards */
+.dashboard-card{
+    background-color: white;
+    padding: 20px 25px;
+    border-radius: 10px;
+    box-shadow: 0px 0px 6px rgba(0,0,0,0.15);
+    flex: 1;
+    min-width: 250px;
+}
+
+.dashboard-card h3{
+    color: blue;
+    font-size: 20px;
+    font-family: Arial, Helvetica, sans-serif;
+    margin-top: 0;
+}
+
+.dashboard-card p{
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 15px;
+    color: black;
+}
+
+.dashboard-card a{
+    text-decoration: none;
+    font-family: Arial, Helvetica, sans-serif;
+    color: blue;
+    font-weight: bold;
+}
+
+/* ---------- Section titles: Profile / Tasks / Coding ---------- */
+#profile, #tasks, #coding{
+    padding: 60px 80px;
+}
+
+#profile h2, #tasks h2, #coding h2{
+    text-align: center;
+    font-size: 28px;
+    color: #1E1B4B;
+    font-family: Arial, Helvetica, sans-serif;
+    margin-bottom: 5px;
+}
+
+#profile > p, #tasks > p, #coding > p{
+    text-align: center;
+    font-family: Arial, Helvetica, sans-serif;
+    color: #555;
+    margin-bottom: 30px;
+}
+
+/* ---------- Student Profile form ---------- */
+.profile-form{
+    background-color: white;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0px 0px 6px rgba(0,0,0,0.1);
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+.profile-form label{
+    display: block;
+    font-weight: bold;
+    font-family: Arial, Helvetica, sans-serif;
+    margin-bottom: 6px;
+    color: #1E1B4B;
+}
+
+.profile-form input{
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-family: Arial, Helvetica, sans-serif;
+    box-sizing: border-box;
+}
+
+.profile-form button{
+    grid-column: 1 / -1;
+    justify-self: start;
+    padding: 10px 25px;
+    background-color: #4338CA;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.profile-form button:hover{
+    background-color: #372ea3;
+}
+
+/* Career Goal field spans both columns */
+#careerGoal{
+    grid-column: 1 / -1;
+}
+
+/* ---------- Task Manager ---------- */
+.task-form{
+    display: flex;
+    gap: 15px;
+    align-items: flex-end;
+    margin-bottom: 30px;
+    flex-wrap: wrap;
+}
+
+.task-form input[type="text"],
+.task-form input[type="date"]{
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.task-form button{
+    padding: 10px 20px;
+    background-color: #4338CA;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.task-form button:hover{
+    background-color: #372ea3;
+}
+
+.task-card{
+    background-color: white;
+    padding: 18px 25px;
+    border-radius: 10px;
+    box-shadow: 0px 0px 6px rgba(0,0,0,0.1);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 15px;
+}
+
+.task-card h4{
+    margin: 0 0 5px 0;
+    font-family: Arial, Helvetica, sans-serif;
+    color: #1E1B4B;
+}
+
+.task-card p{
+    margin: 2px 0;
+    font-size: 14px;
+    color: #555;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.status-badge{
+    padding: 6px 14px;
+    border-radius: 20px;
+    font-size: 13px;
+    font-weight: bold;
+    font-family: Arial, Helvetica, sans-serif;
+    cursor: pointer;
+}
+
+.status-pending{
+    background-color: #FDE68A;
+    color: #92400E;
+}
+
+.status-completed{
+    background-color: #A7F3D0;
+    color: #065F46;
+}
+
+/* ---------- Coding Practice Tracker ---------- */
+.coding-form{
+    display: flex;
+    gap: 15px;
+    flex-wrap: wrap;
+    align-items: center;
+    margin-bottom: 30px;
+}
+
+.coding-form input[type="text"],
+.coding-form select{
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.coding-form button{
+    padding: 10px 20px;
+    background-color: #4338CA;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.coding-form button:hover{
+    background-color: #372ea3;
+}
+
+table{
+    width: 100%;
+    border-collapse: collapse;
+    background-color: white;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0px 0px 6px rgba(0,0,0,0.1);
+}
+
+thead{
+    background-color: #E0E7FF;
+}
+
+th{
+    text-align: left;
+    padding: 15px;
+    font-family: Arial, Helvetica, sans-serif;
+    color: #3730A3;
+}
+
+td{
+    padding: 15px;
+    font-family: Arial, Helvetica, sans-serif;
+    border-top: 1px solid #eee;
+    color: black;
+}
+
+/* ---------- Footer ---------- */
+.footer{
+    background-color: #1E1B4B;
+    color: white;
+    text-align: center;
+    padding: 40px 20px;
+}
+
+.footer h4{
+    font-size: 22px;
+    font-family: Arial, Helvetica, sans-serif;
+    margin-bottom: 8px;
+}
+
+.footer p{
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 14px;
+    color: #C7D2FE;
+}
+
+hr{
+    border: none;
+    border-top: 1px solid #E5E7EB;
+    margin: 0;
+}
